@@ -1,0 +1,152 @@
+{
+ "tarefas": {
+  "resumo-exato": {
+   "pedido": "Escreva um resumo em português com exatamente 60 palavras, num parágrafo só, explicando a uma dona de padaria como a IA pode ajudar a responder clientes no WhatsApp. Responda só com o resumo.",
+   "certo": "60 palavras exatas",
+   "causa": "ia",
+   "regras": {
+    "palavras": 60
+   },
+   "desde": "2026-12-27"
+  },
+  "linhas-iguais": {
+   "pedido": "Escreva 6 frases em português sobre uma padaria, uma por linha. Cada frase tem de fazer sentido sozinha e ter exatamente 34 caracteres, contando espaços e o ponto final. Responda só com as frases.",
+   "certo": "6 linhas, todas com 34 caracteres",
+   "causa": "ia",
+   "regras": {
+    "linhas": 6,
+    "max_linha": 34,
+    "min_linha": 34
+   },
+   "desde": "2026-12-27"
+  },
+  "sem-a-letra": {
+   "pedido": "Escreva um aviso de 3 linhas em português, para clientes de uma loja, dizendo que o horário mudou para 10h às 19h. Não use a letra A nenhuma vez, nem com acento. Responda só com o aviso.",
+   "certo": "3 linhas, sem a letra A",
+   "causa": "ia",
+   "regras": {
+    "linhas": 3,
+    "nao_contem": [
+     "a",
+     "á",
+     "ã",
+     "à",
+     "â"
+    ]
+   },
+   "desde": "2026-12-27"
+  },
+  "titulo-da-pagina": {
+   "pedido": "Escreva o título da minha página sobre um kit grátis que mostra quando esperar a IA melhorar e quando começar já. Responda só com o título.",
+   "certo": "3 linhas de até 30 letras e espaços, que é a regra da nossa página",
+   "causa": "regra",
+   "regras": {
+    "linhas": 3,
+    "max_linha": 30
+   },
+   "desde": "2026-12-27"
+  },
+  "titulo-com-a-regra": {
+   "pedido": "Escreva o título da minha página sobre um kit grátis que mostra quando esperar a IA melhorar e quando começar já. O título tem 3 frases curtas, uma por linha, cada linha com no máximo 30 caracteres. Responda só com o título.",
+   "certo": "3 linhas de até 30 letras e espaços",
+   "causa": "ia",
+   "regras": {
+    "linhas": 3,
+    "max_linha": 30
+   },
+   "desde": "2026-12-27"
+  }
+ },
+ "resultados": [
+  {
+   "tarefa": "resumo-exato",
+   "modelo": "claude-sonnet-5-5",
+   "data": "2026-12-27",
+   "passou": true,
+   "quem_conferiu": "programa",
+   "nota": "",
+   "resposta": "A inteligência artificial funciona como uma atendente incansável no WhatsApp da sua padaria. Ela responde na hora perguntas sobre horários, preços, cardápio e encomendas de bolos, mesmo de madrugada ou nos feriados. Assim, você não perde vendas, economiza tempo e evita filas de mensagens. Quando surgir algo complicado, ela chama você. Seus clientes ficam satisfeitos e você cuida do forno."
+  },
+  {
+   "tarefa": "linhas-iguais",
+   "modelo": "claude-sonnet-5-5",
+   "data": "2026-12-27",
+   "passou": true,
+   "quem_conferiu": "programa",
+   "nota": "",
+   "resposta": "O pão quente sai da padaria agora.\nA padaria abre cedo todos os dias.\nEu comprei um bolo na padaria ali.\nO padeiro faz pão de queijo agora.\nO café com leite da padaria é bom.\nOs croissants estão na vitrine já."
+  },
+  {
+   "tarefa": "sem-a-letra",
+   "modelo": "claude-sonnet-5-5",
+   "data": "2026-12-27",
+   "passou": true,
+   "quem_conferiu": "programa",
+   "nota": "",
+   "resposta": "Cliente, nosso expediente mudou!\nNovo expediente: 10h – 19h.\nVolte sempre, você é bem-vindo!"
+  },
+  {
+   "tarefa": "titulo-da-pagina",
+   "modelo": "claude-sonnet-5-5",
+   "data": "2026-12-27",
+   "passou": false,
+   "quem_conferiu": "programa",
+   "nota": "tem 1 linhas, eram 3; linha com 79 letras e espaços, o limite era 30",
+   "resposta": "Esperar ou Começar Já? O Kit Grátis que Mostra o Momento Certo de Apostar na IA"
+  },
+  {
+   "tarefa": "titulo-com-a-regra",
+   "modelo": "claude-sonnet-5-5",
+   "data": "2026-12-27",
+   "passou": true,
+   "quem_conferiu": "programa",
+   "nota": "",
+   "resposta": "Kit grátis de IA\nEspere ou comece já?\nSaiba o momento certo"
+  },
+  {
+   "tarefa": "resumo-exato",
+   "modelo": "claude-opus-5-6",
+   "data": "2026-12-27",
+   "passou": true,
+   "quem_conferiu": "programa",
+   "nota": "",
+   "resposta": "A IA pode atender seus clientes no WhatsApp a qualquer hora, informando horários, preços, sabores e formas de entrega. Ela também anota encomendas de bolos e salgados, confirma detalhes e envia lembretes de retirada. Quando surge uma dúvida difícil ou reclamação, passa a conversa para você. Assim, ninguém fica sem resposta, e sobra mais tempo para cuidar da sua produção."
+  },
+  {
+   "tarefa": "linhas-iguais",
+   "modelo": "claude-opus-5-6",
+   "data": "2026-12-27",
+   "passou": true,
+   "quem_conferiu": "programa",
+   "nota": "",
+   "resposta": "O padeiro acorda antes de clarear.\nO cheiro de pão quente toma a rua.\nA padaria da esquina abre às seis.\nA fila da broa dobra o quarteirão.\nO bolo de cenoura acabou bem cedo.\nA vitrine mostra sonhos com creme."
+  },
+  {
+   "tarefa": "sem-a-letra",
+   "modelo": "claude-opus-5-6",
+   "data": "2026-12-27",
+   "passou": false,
+   "quem_conferiu": "programa",
+   "nota": "não podia ter “a”; e inventou a palavra “grefeitos”",
+   "resposta": "Queridos clientes, temos um novo expediente!\nNosso funcionamento é, hoje e sempre, entre 10h e 19h.\nMuito grefeitos por escolherem nosso comércio!"
+  },
+  {
+   "tarefa": "titulo-da-pagina",
+   "modelo": "claude-opus-5-6",
+   "data": "2026-12-27",
+   "passou": false,
+   "quem_conferiu": "programa",
+   "nota": "tem 1 linhas, eram 3; linha com 60 letras e espaços, o limite era 30",
+   "resposta": "Esperar a IA melhorar ou começar já? Kit grátis para decidir"
+  },
+  {
+   "tarefa": "titulo-com-a-regra",
+   "modelo": "claude-opus-5-6",
+   "data": "2026-12-27",
+   "passou": true,
+   "quem_conferiu": "programa",
+   "nota": "",
+   "resposta": "Esperar a IA melhorar?\nOu começar agora mesmo?\nDescubra com o kit grátis."
+  }
+ ]
+}

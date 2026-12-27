@@ -1,0 +1,15 @@
+tarefa              claude-sonnet-5-5  claude-opus-5-6
+resumo-exato        passou             passou
+linhas-iguais       passou             passou
+sem-a-letra         passou             erra
+titulo-da-pagina    erra               erra
+titulo-com-a-regra  passou             passou
+
+VOLTOU A ERRAR
+- sem-a-letra: passava com claude-sonnet-5-5, errou com claude-opus-5-6
+
+PODE ESPERAR O PRÓXIMO MODELO
+- sem-a-letra: não podia ter “a”; e inventou a palavra “grefeitos”
+
+ESPERAR NÃO RESOLVE: ESCREVA A SUA REGRA
+- titulo-da-pagina: tem 1 linhas, eram 3; linha com 60 letras e espaços, o limite era 30
