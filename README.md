@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Grande Sono ou Mão na Massa?](guia/assets/banner.jpg)](https://inematds.github.io/grande-sono/guia/)
+[![Grande Sono ou Mão na Massa?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grande-sono/guia/)
 
 ## O que é
 
@@ -10,7 +10,7 @@ Você estuda uma ferramenta de IA até tarde e, meses depois, o modelo novo faz 
 
 ## 📖 Guia de uso
 
-**https://inematds.github.io/grande-sono/guia/**
+**https://linnoff88-dev.github.io/arckhe-grande-sono/guia/**
 
 Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
@@ -20,7 +20,7 @@ Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 Quero decidir se uma tarefa minha com IA pode esperar o próximo modelo ou se vale começar agora.
 Me pergunte, uma pergunta por vez, e espere a minha resposta: qual é a tarefa e o objetivo; para quando preciso; o que a IA erra hoje; se o erro é limite da IA ou se falta uma regra minha no pedido; o que eu faria agora e que serviria também no próximo modelo.
 No fim, diga: esperar ou começar, por quê, e o que devo guardar como teste. Se faltar uma regra minha, escreva a regra comigo.
-Se você consegue ler sites e mexer em arquivos, leia antes https://github.com/inematds/grande-sono e me ofereça o "meu teste de modelo" do kit. Não instale nem mude nada sem o meu sim. Não peça dados de clientes, de saúde nem das minhas finanças.
+Se você consegue ler sites e mexer em arquivos, leia antes https://github.com/linnoff88-dev/arckhe-grande-sono e me ofereça o "meu teste de modelo" do kit. Não instale nem mude nada sem o meu sim. Não peça dados de clientes, de saúde nem das minhas finanças.
 ```
 
 ## Quanto custa
@@ -50,7 +50,7 @@ Este kit serve para você saber o que pode esperar a próxima IA e em que aceler
 Python 3.8 ou mais novo, só biblioteca padrão. Testado em Linux com Python 3.12, em 27/12/2026. As mensagens do programa são em português.
 
 ```bash
-git clone https://github.com/inematds/grande-sono.git
+git clone https://github.com/linnoff88-dev/arckhe-grande-sono.git
 cd grande-sono/kit/meu-teste-de-modelo
 python3 -m unittest
 ```

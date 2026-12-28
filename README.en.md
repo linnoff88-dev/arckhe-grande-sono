@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Grande Sono or Hands On?](guia/assets/banner-en.jpg)](https://inematds.github.io/grande-sono/guia/en/)
+[![Grande Sono or Hands On?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grande-sono/guia/en/)
 
 ## What it is
 
@@ -12,7 +12,7 @@ Note: the files in the `kit` folder and FONTES.md are only available in Portugue
 
 ## 📖 User guide
 
-**https://inematds.github.io/grande-sono/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-grande-sono/guia/en/**
 
 Build from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
@@ -22,7 +22,7 @@ Build from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 I want to decide whether one of my AI tasks can wait for the next model or whether it's worth starting now.
 Ask me, one question at a time, and wait for my answer: what the task and the goal are; when I need it by; what the AI gets wrong today; whether the error is a limit of the AI or a rule of mine is missing from the prompt; what I would do now that would also be useful with the next model.
 At the end, tell me: wait or start, why, and what I should save as a test. If a rule of mine is missing, write the rule with me.
-If you can read websites and work with files, first read https://github.com/inematds/grande-sono and offer me the kit's "my model test". Don't install or change anything without my yes. Don't ask for client data, health data or data about my finances.
+If you can read websites and work with files, first read https://github.com/linnoff88-dev/arckhe-grande-sono and offer me the kit's "my model test". Don't install or change anything without my yes. Don't ask for client data, health data or data about my finances.
 ```
 
 ## How much it costs
@@ -52,7 +52,7 @@ This kit helps you know what can wait for the next AI and what to speed up on ri
 Python 3.8 or newer, standard library only. Tested on Linux with Python 3.12, on December 27, 2026. The program's messages are in Portuguese.
 
 ```bash
-git clone https://github.com/inematds/grande-sono.git
+git clone https://github.com/linnoff88-dev/arckhe-grande-sono.git
 cd grande-sono/kit/meu-teste-de-modelo
 python3 -m unittest
 ```

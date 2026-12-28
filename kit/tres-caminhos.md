@@ -14,15 +14,15 @@
 | **AL6** | também propõe melhorias no próprio trabalho | decide se a proposta entra | as propostas vêm com teste, e quem testa não é quem propôs |
 | **AL7** | aplica a melhoria sozinha, dentro dos limites que você marcou | marca os limites e pode parar tudo | dá para desfazer, há teto de gasto e um botão de parar |
 
-Os degraus AL1 a AL5 estão no kit [Níveis de autonomia](https://github.com/inematds/niveis-autonomia). O AL6 é leitura do INEMA, no kit [Controle AL6](https://github.com/inematds/controle-al6). **O AL7 é uma proposta nossa, não um sistema pronto.** Nenhum deles é padrão oficial. Em todos, as regras são suas: a IA não muda objetivo, permissão nem limite.
+Os degraus AL1 a AL5 estão no kit [Níveis de autonomia](https://github.com/linnoff88-dev/niveis-autonomia). O AL6 é leitura do ARCKHÉ AI, no kit [Controle AL6](https://github.com/linnoff88-dev/controle-al6). **O AL7 é uma proposta nossa, não um sistema pronto.** Nenhum deles é padrão oficial. Em todos, as regras são suas: a IA não muda objetivo, permissão nem limite.
 
 ## O que já fizemos e o que fica quando o modelo muda
 
 | Peça | O que fica |
 |---|---|
-| [EngineBridge](https://github.com/inematds/enginebridge) (escolhe qual IA atende cada etapa) | não depender de um fornecedor só |
+| [EngineBridge](https://github.com/linnoff88-dev/enginebridge) (escolhe qual IA atende cada etapa) | não depender de um fornecedor só |
 | Escada de autonomia | o método para soltar aos poucos |
-| [Zelador](https://github.com/inematds/zelador) (confere as rotinas de madrugada) | o que se aprendeu com as falhas |
+| [Zelador](https://github.com/linnoff88-dev/zelador) (confere as rotinas de madrugada) | o que se aprendeu com as falhas |
 | Um observador que registra o que acontece | o conhecimento da operação |
 | Conserto automático com teste e limite | a capacidade de se corrigir |
 | Quarentena (a mudança fica em espera antes de valer) | o controle de qualidade |

@@ -33,7 +33,7 @@ grande-sono/
 
 ## Pasos
 
-1. 🧠 **Descargar.** `git clone https://github.com/inematds/grande-sono.git && cd grande-sono/kit/meu-teste-de-modelo` (Grande Sono significa «Gran Sueño»)
+1. 🧠 **Descargar.** `git clone https://github.com/linnoff88-dev/arckhe-grande-sono.git && cd grande-sono/kit/meu-teste-de-modelo` (Grande Sono significa «Gran Sueño»)
 2. ⚙️ **Comprobar.** `python3 -m unittest` → `Ran 12 tests` y `OK`
 3. ⚙️ **Ver el ejemplo.** `(cd exemplo && python3 ../meu_teste.py placar)` → el marcador con `VOLTOU A ERRAR` (volvió a fallar) y `ESPERAR NÃO RESOLVE` (esperar no lo resuelve)
 4. 🧠 **Guardar tu primera tarea.**

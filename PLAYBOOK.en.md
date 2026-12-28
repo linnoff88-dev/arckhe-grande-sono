@@ -33,7 +33,7 @@ Note: the files in the kit folder and FONTES.md exist only in Portuguese.
 
 ## Steps
 
-1. 🧠 **Download Grande Sono (“Big Sleep”).** `git clone https://github.com/inematds/grande-sono.git && cd grande-sono/kit/meu-teste-de-modelo`
+1. 🧠 **Download Grande Sono (“Big Sleep”).** `git clone https://github.com/linnoff88-dev/arckhe-grande-sono.git && cd grande-sono/kit/meu-teste-de-modelo`
 2. ⚙️ **Check.** `python3 -m unittest` → `Ran 12 tests` and `OK`
 3. ⚙️ **See the example.** `(cd exemplo && python3 ../meu_teste.py placar)` → the scoreboard with `VOLTOU A ERRAR` (FAILING AGAIN) and `ESPERAR NÃO RESOLVE` (WAITING WON'T FIX IT)
 4. 🧠 **Save your first task.**

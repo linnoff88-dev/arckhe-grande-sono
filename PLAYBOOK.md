@@ -31,7 +31,7 @@ grande-sono/
 
 ## Passos
 
-1. 🧠 **Baixar.** `git clone https://github.com/inematds/grande-sono.git && cd grande-sono/kit/meu-teste-de-modelo`
+1. 🧠 **Baixar.** `git clone https://github.com/linnoff88-dev/arckhe-grande-sono.git && cd grande-sono/kit/meu-teste-de-modelo`
 2. ⚙️ **Conferir.** `python3 -m unittest` → `Ran 12 tests` e `OK`
 3. ⚙️ **Ver o exemplo.** `(cd exemplo && python3 ../meu_teste.py placar)` → o placar com `VOLTOU A ERRAR` e `ESPERAR NÃO RESOLVE`
 4. 🧠 **Guardar a sua primeira tarefa.**
